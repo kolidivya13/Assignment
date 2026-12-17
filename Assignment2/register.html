@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            background-color: white;
+            margin: 0;
+            width: 400px;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+        h1{
+            text-align: center;
+        }
+        h2{
+            text-align: center;
+            color: gray;
+            font-size: 18px;
+        }
+        label{
+            font-weight: bold;
+        }
+        input{
+            width: 100%;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            padding: 10px;
+            font-size: 15px;
+            box-sizing: border-box;
+            border-radius: 6px;
+        }
+        #submit{
+            font-size: 15px;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            background-color: #667eea;
+            color: white;
+            margin-top: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+         #submit:hover {
+            background-color: #5368d5;
+        }
+        .signup{
+            text-align:  center;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1>Create Account</h1>
+        <h2>Register to get started</h2>
+
+        <div>
+            <label for="">Full Name</label><br>
+            <input type="text" placeholder="Enter your name">
+        </div>
+         <div>
+            <label for="">Email Address</label><br>
+            <input type="email" placeholder="Enter your email">
+        </div>
+         <div>
+            <label for="">Phone Number</label><br>
+            <input type="tel" placeholder="Enter your Phone number">
+        </div>
+         <div>
+            <label for="">Password</label><br>
+            <input type="password" placeholder="Create a password">
+        </div>
+         <div>
+            <label for="">Confirm Password</label><br>
+            <input type="password" placeholder="Confirm your password">
+        </div>
+        <div>
+            <input id="submit" type="submit" value="Register">
+        </div>
+        <div class="signup">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+       
+
+    </form>
+   
+</body>
+</html>
