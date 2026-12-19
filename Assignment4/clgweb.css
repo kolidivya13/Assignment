@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px; 
+    background-color: #0F172B;
+    color: white;
+    align-items: center;
+}
+.logo h2{
+    font-size: 25px;
+}
+nav a{
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: blue;
+}
+.hero{
+    height: 600px;
+       background-image:
+        linear-gradient(rgba(0,0,0,0.45),
+                        rgba(0,0,0,0.45)),
+        url("sunbeam.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+}
+.hero-content{
+    max-width: 600px;
+    padding: 20px;
+}
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+.btn{
+    background-color: orange;
+    color:black;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 15px;
+
+}
+.btn:hover{
+    background-color: darkorange;
+}
+
+footer {
+    background-color: #0F172B;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 7px;
+}
+
+footer hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #45617d;
+}
+.contact{
+    height: 200px;
+}

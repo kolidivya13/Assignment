@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px; 
+    /* background-color: #15395e; */
+    background-color: #0F172B;
+    color: white;
+    align-items: center;
+}
+.logo h2{
+    font-size: 25px;
+}
+nav a{
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: blue;
+}
+
+.hero{
+    height: 350px;
+    display: flex;
+    background-color:#27348B;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+}
+.hero-content{
+    max-width: 600px;
+    padding: 20px;
+}
+.hero h3{
+    font-size: 15px;
+    color: skyblue;
+}
+.hero h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    color: skyblue;
+}
+.mv{
+    background-color: #f3f6fc;
+    text-align: center;
+    padding: 40px 5%;
+}
+
+
+.mv-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.mission {
+    background-color: white;
+    width: 50%;
+    padding: 25px 15px;
+    border-radius: 8px;
+    border-bottom: 3px solid orange;
+}
+.mission h1 {
+    margin-bottom: 10px;
+}
+
+.mission h3 {
+    color: #15395e;
+    margin-bottom: 10px;
+}
+
+.mission p {
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.aboutus{
+    text-align: center;
+    background-color: #f3f6fc;
+    color:black;
+    padding: 40px 5%;
+}
+.aboutus h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.aboutus p{
+    font-size: 15px;
+}
+footer {
+    background-color: #0F172B;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 7px;
+}
+
+footer hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #45617d;
+}

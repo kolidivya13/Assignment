@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px; 
+    /* background-color: #15395e; */
+    background-color: #0F172B;
+    color: white;
+    align-items: center;
+}
+.logo h2{
+    font-size: 25px;
+}
+nav a{
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: blue;
+}
+
+.hero{
+    height: 300px;
+    display: flex;
+    background-color:#27348B;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+}
+.hero-content{
+    max-width: 600px;
+    padding: 20px;
+}
+.hero h3{
+    font-size: 15px;
+    color: skyblue;
+}
+.hero h1 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    color: skyblue;
+}
+.course{
+    background-color: #f3f6fc;
+    text-align: center;
+    padding: 40px 5%;
+}
+*
+        .container {
+            max-width: 586px;
+            margin: auto;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        
+        }
+
+        .contact-box {
+            display: flex;
+            align-items: center;
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 22px;
+            padding: 27px 25px;
+            margin-bottom: 25px;
+            gap: 20px;
+        }
+        
+
+        .details h4 {
+            color:white;
+            font-size: 14px;
+            margin-bottom: 7px;
+            letter-spacing: 1px;
+        }
+
+        .details h3 {
+            font-size: 17px;
+            margin-bottom: 6px;
+            color: white;
+        }
+
+        .details p {
+            color: white;
+            font-size: 14px;
+        }
+
+        .office-hours {
+            background: linear-gradient(120deg, #2563eb, #4f2de0);
+            padding: 34px 30px;
+            border-radius: 22px;
+            margin-top: 25px;
+        }
+
+        .office-hours h2 {
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+
+        .time-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 17px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+            font-size: 16px;
+        }
+
+        .time-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .time-row strong {
+            font-size: 16px;
+        }
+
+        .closed {
+            color: #93c5fd;
+            font-weight: bold;
+        }
+
+
+footer {
+    background-color: #0F172B;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 7px;
+}
+
+footer hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #45617d;
+}

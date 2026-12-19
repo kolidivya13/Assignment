@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #245985;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            background-color: white;
+            margin: 0;
+            padding: 30px;
+            border-radius: 15px;
+            width: 350px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 15px;
+            color: gray;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        #email {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            font-size: 15px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        #Password {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px; 
+            font-size: 15px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        #submit {
+            font-size: 15px;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            background-color: #667eea;
+            color: white;
+            margin-top: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        #submit:hover {
+            background-color: #5368d5;
+        }
+        .register{
+            text-align: center;
+            margin-top: 30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form action="">
+
+        <h1>Welcome Back!</h1>
+        <h2>Login to your account</h2>
+
+        <div>
+            <label>Email Address</label><br>
+            <input id="email" type="email" placeholder="Enter your email">
+        </div>
+
+        <div>
+            <label>Password</label><br>
+            <input id="Password" type="password" placeholder="Enter your password">
+        </div>
+
+        <div>
+            <input id="submit" type="submit" value="Login">
+        </div>
+         <div class="register">
+            Don't have an accoount?
+            <a href="register.html">Register</a>
+        </div>
+
+    </form>
+
+</body>
+</html>
