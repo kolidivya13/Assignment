@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="counter.css">
+    
+</head>
+<body>
+    <div class="main">
+        <div class="counter">
+            <h1>Counter Application</h1>
+            <h2 id="input">0</h2><br>
+            <button id="dec" onclick="decrement()">- Decrement</button>
+            <button id="inc" onclick="increment()">+ Increment</button>
+            <button id="Reset" onclick="reset()"> Reset</button>
+        </div>
+    
+    <div class="value">
+        <div class="value-content">
+            <h1 style="color: green;">+5</h1>
+            <h2>(Positive Value)</h2>
+        </div>
+        <div class="value-content">
+            <h1 style="color: red;">-5</h1>
+            <h2>(Negative Value)</h2>
+        </div>
+        
+        <div class="value-content">
+            <h1 style="color: black;">0</h1>
+            <h2>(Zero Value)</h2>
+        </div>
+    </div>
+    </div>
+<script>  
+let count = 0;
+
+function display() {
+    document.getElementById("input").innerHTML = count;
+
+    if (count > 0) {
+        document.getElementById("input").style.color = "green";
+    }
+    else if (count < 0) {
+        document.getElementById("input").style.color = "red";
+    }
+    else {
+        document.getElementById("input").style.color = "black";
+    }
+}
+
+function increment() {
+    count++;
+    display();
+}
+
+function decrement() {
+    count--;
+    display();
+}
+
+function reset() {
+    count = 0;
+    display();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    
+
+    <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>☑ To-Do List</h1>
+
+        <div class="input-box">
+            <input type="text" id="taskInput"
+                placeholder="Enter a task...">
+
+            <button id="add" onclick="addTask()">
+                + Add Task
+            </button>
+        </div>
+
+        <div class="total">
+            <div>
+                ☷ Total Tasks: <span id="totalTasks">0</span>
+            </div>
+
+            <div id="completed">
+                ✔ Completed: <span id="completedTasks">0</span>
+            </div>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+<script>
+
+function addTask() {
+
+    let input = document.getElementById("taskInput");
+
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    let li = document.createElement("li");
+
+    let div = document.createElement("div");
+    div.className = "task";
+
+    let checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+
+    let span = document.createElement("span");
+    span.innerHTML = task;
+
+    checkbox.onclick = function() {
+
+        if (checkbox.checked) {
+            span.classList.add("done");
+        }
+        else {
+            span.classList.remove("done");
+        }
+
+        updateCount();
+    };
+
+    let deleteBtn = document.createElement("button");
+    deleteBtn.innerHTML = "Delete";
+    deleteBtn.className = "delete";
+
+    deleteBtn.onclick = function() {
+        li.remove();
+        updateCount();
+    };
+
+    div.appendChild(checkbox);
+    div.appendChild(span);
+
+    li.appendChild(div);
+    li.appendChild(deleteBtn);
+
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+
+    updateCount();
+}
+
+function updateCount() {
+
+    let total = document.querySelectorAll("#taskList li").length;
+
+    let completed = document.querySelectorAll(
+        "#taskList input:checked"
+    ).length;
+
+    document.getElementById("totalTasks").innerHTML = total;
+
+    document.getElementById("completedTasks").innerHTML = completed;
+}
+
+</script>
+
+</body>
+</html>

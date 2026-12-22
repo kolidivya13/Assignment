@@ -1,0 +1,109 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F1F6FD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main {
+    background: linear-gradient(to bottom, #6FB7F7 0%, #80DEEA 100%);
+    width: 875px;
+    min-height: 700px;
+    padding: 30px 25px 20px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.counter {
+    width: 75%;
+    min-height: 435px;
+    background: linear-gradient(to bottom, #FFFFFF 0%, #F8FAFF 100%);
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.counter h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.counter h2 {
+    width: 80%;
+    height: 110px;
+    margin: 25px auto 55px;
+    border-radius: 20px;
+    align-content: center;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    background: linear-gradient(to bottom, #F5F5F5, #EAEAEA);
+    border: none;
+    color: rgb(15, 14, 14);
+}
+
+button {
+    height: 55px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: none;
+    font-size: 18px;
+    color: white;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+#dec {
+    width: 25%;
+    margin-left: 5%;
+    background: linear-gradient(to bottom, #FF3333, #CC0000);
+}
+
+#inc {
+    width: 25%;
+    margin-left: 5%;
+    background: linear-gradient(to bottom, #28A745, #14752B);
+}
+
+#Reset {
+    width: 20%;
+    margin-left: 5%;
+    background: linear-gradient(to bottom, #999999, #666666);
+}
+
+.value {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    text-align: center;
+    gap: 18px;
+    margin-top: 50px;
+}
+
+.value-content {
+    flex: 1;
+    background: linear-gradient(to bottom, #FFFFFF, #F8FAFF);
+    font-size: 13px;
+    border-radius: 15px;
+    padding: 15px 5px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.value-content h1 {
+    font-size: 40px;
+}
+
+.value-content h2 {
+    font-size: 16px;
+}
